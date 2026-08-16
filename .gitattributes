@@ -1,0 +1,9 @@
+# Text files should use CRLF line endings (Windows convention for Delphi)
+*.pas text eol=crlf
+*.dpr text eol=crlf
+*.dfm text eol=crlf
+*.xfm text eol=crlf
+*.dpk text eol=crlf
+*.inc text eol=crlf
+*.rc text eol=crlf
+*.sh text eol=lf
