@@ -60,6 +60,39 @@ __history/
 __recovery/
 *.~*
 
+# --- Output Directories ---
+*/Debug/
+*/Release/
+Win32/
+Win64/
+OSX64/
+Android/
+iOSDevice32/
+iOSDevice64/
+Output/
+Bin/
+Build/
+
+# --- IDE-Specific Files ---
+*.local
+*.identcache
+*_history/
+__history/
+__local.dpc
+*.mht
+
+# --- Configuration Files (Regenerate) ---
+*.cfg
+*.dproj.local
+*.dproj.user
+*.groupproj
+*.bdsgroup
+*.bdsproj
+
+# --- Backup Files ---
+*.~*
+*~
+
 # Castalia statistics file (since XE7 Castalia is distributed with Delphi)
 *.stat
 
