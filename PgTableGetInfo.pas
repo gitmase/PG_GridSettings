@@ -48,7 +48,7 @@ const
   LOG_FILE_NAME = 'FileReaderWriter.log';
 
 // -------------------------------------------------------------------
-// Logging
+// Logging  to Logfile
 // -------------------------------------------------------------------
 
 procedure TPgTableGet.LogMsg(const Msg: string);
